@@ -136,7 +136,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z0TB951938</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -159,7 +159,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z0TB952751</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -320,7 +320,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z4TB953305</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -343,7 +343,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z5TB949523</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -458,7 +458,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z8TB951928</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -504,7 +504,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z8TB953131</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
