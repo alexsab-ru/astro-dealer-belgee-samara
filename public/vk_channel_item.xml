@@ -297,7 +297,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z4TB953174</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -343,7 +343,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z5TB951918</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -366,7 +366,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z5TB952678</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -458,29 +458,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z8TB952688</vin>
-    <availability>на заказ</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>Y4K86C2Z8TB953131</id>
-    <link>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-grey-2026/</link>
-    <brand>Belgee</brand>
-    <model>X50+</model>
-    <year>2026</year>
-    <title>Belgee X50+ Актив 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z8TB953131/0/full.webp?v=0a1528913d39</image_link>
-    <price>2319990 RUB</price>
-    <sale_price>2319990 RUB</sale_price>
-    <min_price>2319990 RUB</min_price>
-    <max_price>2319990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Belgee X50+, Актив, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>Y4K86C2Z8TB953131</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -527,7 +504,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K86C2Z9TB952702</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -646,29 +623,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>Y4K8722DXTB321064</id>
-    <link>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-white-2026/</link>
-    <brand>Belgee</brand>
-    <model>X70, I Рестайлинг</model>
-    <year>2026</year>
-    <title>Belgee X70, I Рестайлинг Стиль 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722DXTB321064/0/full.webp?v=23843c203717</image_link>
-    <price>2839990 RUB</price>
-    <sale_price>2839990 RUB</sale_price>
-    <min_price>2839990 RUB</min_price>
-    <max_price>2839990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>Y4K8722DXTB321064</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>Y4K8722Z5TB321842</id>
     <link>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-basalt-gray-2026/</link>
     <brand>Belgee</brand>
@@ -688,7 +642,7 @@
       <unit>KM</unit>
     </mileage>
     <vin>Y4K8722Z5TB321842</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
 </channel>
