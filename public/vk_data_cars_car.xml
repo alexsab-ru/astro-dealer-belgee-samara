@@ -12,15 +12,15 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/0/full.webp?v=17b56517dd7a</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/0/full.webp?v=0e4867f654ce</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/1/full.webp?v=2204674e43e7</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/2/full.webp?v=70b81927d931</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/3/full.webp?v=6ee84f81694a</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/3/full.webp?v=37c465134707</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/4/full.webp?v=fdfb465317a4</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/5/full.webp?v=577bb9490742</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z2TB946234/6/full.webp?v=ac1214df6336</image>
@@ -57,7 +57,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>красный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., красный</description>
@@ -103,17 +103,17 @@
       <sale_price>2799990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>513690</max_benefit>
+      <max_benefit>683690</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Оникс, 1.5 AMT (147 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/0/full.webp?v=2a786687de3e</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/1/full.webp?v=bf0bd7c44504</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/1/full.webp?v=cdc5afba8ac7</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/2/full.webp?v=f0df1fdd4ad0</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/3/full.webp?v=1256344e0746</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/4/full.webp?v=0333e8e57763</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/5/full.webp?v=6e7e0d9dc60a</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/5/full.webp?v=f4cecb30b47a</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/6/full.webp?v=5f89ce935e13</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/7/full.webp?v=e9b3878a6255</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8622Z6TB944034/8/full.webp?v=4e863e74d674</image>
@@ -142,7 +142,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -186,7 +186,7 @@
       <sale_price>2799990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>513690</max_benefit>
+      <max_benefit>683690</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Оникс, 1.5 AMT (147 л.с.), 2026 г., черный</description>
@@ -225,7 +225,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -274,7 +274,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -315,6 +315,44 @@
       </images>
     </car>
     <car>
+      <unique_id>Y4K86C2Z2VB900623</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X50+</folder_id>
+      <year>2026</year>
+      <vin>Y4K86C2Z2VB900623</vin>
+      <price>2699990</price>
+      <sale_price>2699990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>628690</max_benefit>
+      <color>серый</color>
+      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z2VB900623/0/full.webp?v=381110ce1657</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z2VB900623/1/full.webp?v=2a0b28fb8538</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>Y4K86C2Z2VB900797</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X50+</folder_id>
+      <year>2026</year>
+      <vin>Y4K86C2Z2VB900797</vin>
+      <price>2699990</price>
+      <sale_price>2699990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>628690</max_benefit>
+      <color>белый</color>
+      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z2VB900797/0/full.webp?v=c5011858ddb0</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z2VB900797/1/full.webp?v=ff64653d2eb9</image>
+      </images>
+    </car>
+    <car>
       <unique_id>Y4K86C2Z3TB953120</unique_id>
       <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-active-4wd-grey-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -325,7 +363,7 @@
       <sale_price>2319990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>371890</max_benefit>
+      <max_benefit>541890</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Актив, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -371,7 +409,7 @@
       <sale_price>2319990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>371890</max_benefit>
+      <max_benefit>541890</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Актив, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -428,7 +466,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -474,7 +512,7 @@
       <sale_price>2319990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>371890</max_benefit>
+      <max_benefit>541890</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Актив, 1.5 AMT (147 л.с.), 2026 г., белый</description>
@@ -500,6 +538,25 @@
       </images>
     </car>
     <car>
+      <unique_id>Y4K86C2Z4VB900588</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-white-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X50+</folder_id>
+      <year>2026</year>
+      <vin>Y4K86C2Z4VB900588</vin>
+      <price>2699990</price>
+      <sale_price>2699990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>628690</max_benefit>
+      <color>белый</color>
+      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z4VB900588/0/full.webp?v=37b11853d5f4</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z4VB900588/1/full.webp?v=25e76a01cd51</image>
+      </images>
+    </car>
+    <car>
       <unique_id>Y4K86C2Z5TB949523</unique_id>
       <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-style-silver-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -510,7 +567,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -555,16 +612,16 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/0/full.webp?v=3cd871b4e991</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/1/full.webp?v=566db18eb5a3</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/1/full.webp?v=ba8196d5b2b7</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/2/full.webp?v=a68eabb93432</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/3/full.webp?v=36094eaaa047</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/4/full.webp?v=54392cbad447</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/4/full.webp?v=1d87843bb4f7</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/5/full.webp?v=3f01852e3976</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/6/full.webp?v=a58bb160e254</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z5TB951918/7/full.webp?v=642318d6312c</image>
@@ -598,7 +655,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -641,7 +698,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -687,7 +744,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -732,7 +789,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -776,7 +833,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -822,7 +879,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -860,6 +917,25 @@
       </images>
     </car>
     <car>
+      <unique_id>Y4K86C2Z9VB900716</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-silver-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X50+</folder_id>
+      <year>2026</year>
+      <vin>Y4K86C2Z9VB900716</vin>
+      <price>2699990</price>
+      <sale_price>2699990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>628690</max_benefit>
+      <color>серебряный</color>
+      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z9VB900716/0/full.webp?v=9a560787444e</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K86C2Z9VB900716/1/full.webp?v=c2c1b4f3d4f3</image>
+      </images>
+    </car>
+    <car>
       <unique_id>Y4K86C2ZXTB950957</unique_id>
       <url>https://belgee-samara.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -870,7 +946,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -913,7 +989,7 @@
       <sale_price>2699990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>458690</max_benefit>
+      <max_benefit>628690</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серебряный</description>
@@ -963,7 +1039,7 @@
       <sale_price>2509990</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>471290</max_benefit>
+      <max_benefit>641290</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г., серый</description>
@@ -997,43 +1073,6 @@
       </images>
     </car>
     <car>
-      <unique_id>Y4K8722D7TB318977</unique_id>
-      <url>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-black-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X70, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>Y4K8722D7TB318977</vin>
-      <price>2839990</price>
-      <sale_price>2839990</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>505790</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AMT (150 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/0/full.webp?v=4efd93b092c3</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/1/full.webp?v=249ec3282e04</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/2/full.webp?v=335d6de3f5bf</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/3/full.webp?v=8b10b637bdda</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/4/full.webp?v=de819033f0de</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/5/full.webp?v=293fbc174839</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/6/full.webp?v=1c9fe2c8d064</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/7/full.webp?v=39c130b3122c</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/8/full.webp?v=31792c003ce4</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/9/full.webp?v=bea6fe16463f</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/10/full.webp?v=b456ec4cf262</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/11/full.webp?v=b34616696846</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/12/full.webp?v=70f34ebb1cc0</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/13/full.webp?v=b621ba786be7</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/14/full.webp?v=8ddb3afa2d93</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/15/full.webp?v=589607b7120c</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/16/full.webp?v=8776f597b3a8</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/17/full.webp?v=30838e002bf0</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D7TB318977/18/full.webp?v=6444db5459cd</image>
-      </images>
-    </car>
-    <car>
       <unique_id>Y4K8722D8TB321063</unique_id>
       <url>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-amt-150-hp-4wd-style-white-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -1050,7 +1089,7 @@
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/0/full.webp?v=fbae99a0f9a2</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/1/full.webp?v=4088f64e34bf</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/1/full.webp?v=cac430456454</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/2/full.webp?v=c5ddb130a08a</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/3/full.webp?v=d0a8e6b52962</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/4/full.webp?v=32ddcd77a4bf</image>
@@ -1058,7 +1097,7 @@
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/6/full.webp?v=319300b287e2</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/7/full.webp?v=8eaa5542036b</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/8/full.webp?v=e31a92e70021</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/9/full.webp?v=b3eb1e1ac8a7</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/9/full.webp?v=d4dae4e183a3</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/10/full.webp?v=9baa1ce6a69f</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/11/full.webp?v=d400b67c7fe0</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/12/full.webp?v=e301224dd79e</image>
@@ -1067,6 +1106,44 @@
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/15/full.webp?v=dd6a0f6c2708</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/16/full.webp?v=0b815549c5c6</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722D8TB321063/17/full.webp?v=3d865585f421</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>Y4K8722Z0VB300707</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-black-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X70, I Рестайлинг</folder_id>
+      <year>2026</year>
+      <vin>Y4K8722Z0VB300707</vin>
+      <price>2745990</price>
+      <sale_price>2745990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>474190</max_benefit>
+      <color>черный</color>
+      <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z0VB300707/0/full.webp?v=2ea89dab91d6</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z0VB300707/1/full.webp?v=6a3e7549f8a8</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>Y4K8722Z1VB300795</unique_id>
+      <url>https://belgee-samara.ru/cars/belgee-x70-i-facelift-15-at-150-hp-style-white-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X70, I Рестайлинг</folder_id>
+      <year>2026</year>
+      <vin>Y4K8722Z1VB300795</vin>
+      <price>2745990</price>
+      <sale_price>2745990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>474190</max_benefit>
+      <color>белый</color>
+      <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z1VB300795/0/full.webp?v=453c4871da83</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z1VB300795/1/full.webp?v=68604358defc</image>
       </images>
     </car>
     <car>
@@ -1086,10 +1163,10 @@
       <description>Автомобиль Belgee X70, I Рестайлинг, Стиль, 1.5 AT (150 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/0/full.webp?v=29c62643ab47</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/1/full.webp?v=8bc482d10bb4</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/1/full.webp?v=3b8788941e8a</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/2/full.webp?v=3ec032078266</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/3/full.webp?v=478acb080620</image>
-        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/4/full.webp?v=aa39ebcc21e9</image>
+        <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/4/full.webp?v=eb5f2f8626a8</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/5/full.webp?v=04143e96ae3b</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/6/full.webp?v=b26a70bfb3e2</image>
         <image>https://img.upspace.ru/cars/belgee-samara.ru/new/Y4K8722Z5TB321842/7/full.webp?v=f73db7c3a7d2</image>
